@@ -1,0 +1,17 @@
+<div style="padding: 20px;">
+  <h1>Chat WebSocket</h1>
+  
+  <!-- Área de mensajes -->
+  <div style="border:1px solid #ccc; height:300px; overflow-y:scroll">
+    <div *ngFor="let msg of mensajes">
+      <strong>{{msg.usuario}}:</strong> {{msg.texto}}
+    </div>
+  </div>
+  
+  <!-- Área de entrada -->
+  <div style="margin-top:10px">
+    <input [(ngModel)]="nombre" placeholder="Tu nombre">
+    <input [(ngModel)]="texto" placeholder="Mensaje">
+    <button (click)="enviar()">Enviar</button>
+  </div>
+</div>
